@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" preserveAspectRatio="xMidYMid slice">
+  <rect width="1600" height="500" fill="#1c9097"/>
+  <g fill="none" stroke="#bfeef0" stroke-width="2" opacity="0.25">
+    <path d="M0 120 Q200 90 400 120 T800 120 T1200 120 T1600 120"/>
+    <path d="M0 220 Q200 190 400 220 T800 220 T1200 220 T1600 220"/>
+    <path d="M0 320 Q200 290 400 320 T800 320 T1200 320 T1600 320"/>
+    <path d="M0 420 Q200 390 400 420 T800 420 T1200 420 T1600 420"/>
+  </g>
+</svg>
