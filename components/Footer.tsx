@@ -1,6 +1,7 @@
 import Container from "./ui/Container";
 import Logo from "./ui/Logo";
-import { footer, socialIcons } from "@/lib/content";
+import { footer } from "@/lib/content";
+import { socialIcons } from "./ui/Icons";
 
 export default function Footer() {
   return (
